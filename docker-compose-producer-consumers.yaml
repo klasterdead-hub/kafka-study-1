@@ -1,0 +1,28 @@
+version: "3.9"
+
+services:
+
+  producer:
+    image: producer:1
+    network_mode: host
+
+
+  consumer-single:
+    image: consumer-single:1
+    network_mode: host
+    depends_on:
+      - producer
+    environment:
+      PYTHONUNBUFFERED: 1
+    volumes:
+      - ./init_conf_single.py:/app/init_conf.py
+
+  consumer-batch:
+    image: consumer-batch:1
+    network_mode: host
+    depends_on:
+      - producer
+    environment:
+      PYTHONUNBUFFERED: 1
+    volumes:
+      - ./init_conf_batch.py:/app/init_conf.py  

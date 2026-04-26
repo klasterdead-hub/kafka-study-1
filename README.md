@@ -1,5 +1,6 @@
 # kafka-study-1
 
+[INFO]
 
 Файлы:
 * init_conf.py              -  настройки для запуска продюсера-генератора и двух консьюмиров
@@ -37,3 +38,8 @@ BatchMessageConsumer.py
 
 
 
+[HOW RUN]
+
+1) Выполнить команды из how_build.txt
+2) Поднимется 3 сервиса: продюсер и 2 консьюмера
+3) Проверить можно через docker logs -f <producer-container/consumer-container>

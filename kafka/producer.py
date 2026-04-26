@@ -17,7 +17,8 @@ init_schema=_Schema(schema_config=init_conf.producer_schema_registry_config,
 
 init_kafka_prod=_Kafka_producer(config=init_conf.producer_config)
 
-#3) Send msg
+#3) Отправка заданного кол-ва сообщений из init_conf.
+# Нечетным - устанавливается ключ "SideA", а четным - "SideB" 
 
 for i in range(0,init_conf.producer_number_msg):
     key_set="SideA"

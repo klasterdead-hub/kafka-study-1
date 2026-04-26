@@ -1,1 +1,5 @@
 docker build -t producer:1 -f Docker-file-producer .
+docker build -t consumer-single:1 -f Docker-file-consumer-single .
+docker build -t consumer-batch:1 -f Docker-file-consumer-batch .
+docker compose -f docker-compose.yaml up -d
+docker compose -f docker-compose-producer-consumers.yaml up -d
