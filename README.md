@@ -1,5 +1,6 @@
 # kafka-study-1
 
+Test jenkins
 [INFO]
 
 Файлы:
